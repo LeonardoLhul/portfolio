@@ -5,6 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 const startipImage = new URL('../assets/projects/startip.png', import.meta.url).href;
 const pugforgeImage = new URL('../assets/projects/pugforge.png', import.meta.url).href;
+const newtaxImage = new URL('../assets/projects/4newtax.png', import.meta.url).href;
 
 const projectsDataPT: Project[] = [
   {
@@ -25,19 +26,45 @@ const projectsDataPT: Project[] = [
     liveUrl: "https://pugforge.com.br/",
 
   },
+  {
+    title: "4NewTax",
+    description: "Landing Page Institucional para Empresa de Inteligência Tributária — 4NewTax.",
+    longDescription: "Desenvolvimento de uma landing page institucional para a 4NewTax, empresa focada em inteligência tributária e soluções voltadas ao SAP. O projeto teve como objetivo apresentar os serviços da empresa de forma clara, moderna e responsiva, com foco em conversão, credibilidade e contato comercial.",
+    tags: ["React", "Tailwind CSS", "TypeScript"],
+    imageUrl: newtaxImage,
+    liveUrl: "https://pugforge.com.br/",
+
+  },
 
 ];
 
 const projectsDataEN: Project[] = [
   {
     title: "Startip",
-    description: "Landing page for a Marketing Agency.",
+    description: "Landing Page for a Marketing Agency Focused on Paid Traffic and Social Media Management",
     longDescription: "Development of a landing page for a marketing agency using Figma (UI/UX), React, Vite, JavaScript, and TailwindCSS. Implementation of a functional form and direct WhatsApp integration for lead generation. ",
     tags: ["React", "Tailwind CSS", "TypeScript"],
     imageUrl: startipImage,
     liveUrl: "https://agenciastartip.com.br/",
   },
-  
+  {
+    title: "PugForge - Studio",
+    description: "Landing page for a studio specialized in miniature painting and custom art creations.",
+    longDescription: "Development of a landing page for a studio specialized in miniature painting and custom art creations, focused on presenting services and capturing potential client contacts. The project was built using Figma for UI/UX design, React, Vite, JavaScript, and TailwindCSS. It also includes integration with the Resend API for automated form submissions via email and a direct contact button through WhatsApp.",
+    tags: ["React", "Tailwind CSS", "TypeScript"],
+    imageUrl: pugforgeImage,
+    liveUrl: "https://pugforge.com.br/",
+
+  },
+  {
+    title: "4NewTax",
+    description: "Institutional Landing Page for a Tax Intelligence Company — 4NewTax.",
+    longDescription: "Development of an institutional landing page for 4NewTax, a company focused on tax intelligence and SAP-related solutions. The project aimed to present the company’s services in a clear, modern, and responsive way, focusing on conversion, credibility, and commercial contact.",
+    tags: ["React", "Tailwind CSS", "TypeScript"],
+    imageUrl: newtaxImage,
+    liveUrl: "https://pugforge.com.br/",
+
+  },
 ];
 
 const ProjectCard: React.FC<{ project: Project; onOpenModal: () => void; language: 'pt' | 'en' }> = ({ project, onOpenModal, language }) => (

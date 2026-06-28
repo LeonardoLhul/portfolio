@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
 
     const greeting = language === 'pt' ? 'Olá, meu nome é ' : 'Hello, my name is ';
     const name = language === 'pt' ? 'Leonardo' : 'Leonardo';
-    const mainTitle = language === 'pt' ? 'Eu construo coisas para a web.' : 'I build things for the web.';
+    const mainTitle = language === 'pt' ? 'Eu construo soluções com código, design e propósito.' : 'I build digital solutions with code, design, and purpose.';
     const intro = language === 'pt' ? 'Eu sou um' : 'I am a';
     const description = language === 'pt'
         ? 'Desenvolvo aplicações web modernas, rápidas e funcionais, sempre buscando unir design limpo, performance e inteligência de dados.'
@@ -69,7 +69,7 @@ const Hero: React.FC = () => {
                         {name}
                     </span>
                 </h2>
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-4">
+                <h1 className="text-4xl md:text-6xl lg:text-5xl font-bold text-white mb-4">
                     {mainTitle}
                 </h1>
                 <h3 className="text-2xl md:text-4xl font-medium text-slate-400 mb-8">
